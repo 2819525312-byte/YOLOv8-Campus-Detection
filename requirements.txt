@@ -1,0 +1,24 @@
+# YOLOv8 校园道路实时目标检测
+# Python 3.10+
+
+# YOLOv8
+ultralytics>=8.0.0
+
+# 图像处理
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# ONNX
+onnx>=1.14.0
+onnxruntime>=1.16.0
+onnx-simplifier>=0.4.0
+
+# 前端
+gradio>=4.0.0
+
+# 工具
+numpy>=1.24.0
+torch>=2.0.0
+torchvision>=0.15.0
+matplotlib>=3.7.0
+tqdm>=4.65.0

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# 数据集
+data/images/*
+data/labels/*
+!data/images/.gitkeep
+!data/labels/.gitkeep
+
+# 输出
+output/
+runs/
+*.pt
+!yolov8n.pt
+
+# IDE
+.vscode/
+.idea/
+*.log
